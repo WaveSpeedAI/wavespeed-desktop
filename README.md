@@ -54,7 +54,7 @@ WaveSpeed Mobile brings the AI Playground, Featured Models, Creative Studio, mod
 | **Background Remover** | Remove backgrounds and download the foreground, background, or mask   |
 | **Image Eraser**       | Remove unwanted objects with inpainting, smart cropping, and blending |
 | **Segment Anything**   | Select and segment objects with interactive point prompts             |
-| **Video Converter**    | Convert between MP4, WebM, AVI, MOV, and MKV formats                  |
+| **Video Converter**    | Convert videos to MP4, WebM, MOV, or MKV                              |
 | **Audio Converter**    | Convert between MP3, WAV, AAC, FLAC, and OGG formats                  |
 | **Image Converter**    | Batch convert JPG, PNG, WebP, GIF, and BMP images                     |
 | **Media Trimmer**      | Trim video and audio by selecting start and end times                 |

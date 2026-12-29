@@ -50,7 +50,7 @@ WaveSpeed Mobile brings the AI Playground, Featured Models, Creative Studio, mod
 | **Image Enhancer**     | Upscale images 2x–4x with multiple quality options                    |
 | **Video Enhancer**     | Frame-by-frame video upscaling with progress and ETA                  |
 | **Face Enhancer**      | Detect and enhance faces with browser-accelerated processing          |
-| **Face Swapper**       | Swap faces with optional post-processing                              |
+| **Face Swapper**       | Swap one or several faces, with three looks and optional enhancement  |
 | **Background Remover** | Remove backgrounds and download the foreground, background, or mask   |
 | **Image Eraser**       | Remove unwanted objects with inpainting, smart cropping, and blending |
 | **Segment Anything**   | Select and segment objects with interactive point prompts             |
@@ -80,7 +80,8 @@ Use the platform buttons at the top of this page to download the latest stable r
 
 1. Download the `.exe` installer from the Windows button above.
 2. Run the installer and follow the prompts.
-3. Launch **WaveSpeed Desktop** from the Start menu.
+3. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. The Windows installer is not code-signed yet, so Windows may warn about it. Only do this for a file you downloaded from this repository or [wavespeed.ai](https://wavespeed.ai/desktop).
+4. Launch **WaveSpeed Desktop** from the Start menu.
 
 </details>
 
@@ -135,7 +136,7 @@ Only install packages downloaded from this repository or linked from [wavespeed.
 
 GitHub displays a SHA-256 digest for each uploaded release asset. Compare that digest before installing a file obtained through a mirror. New releases also include a `SHA256SUMS` manifest.
 
-The GitHub organization, repository URL, website domain, application name, icons, and code-signing identities are part of the official distribution identity. A similarly named repository or application is not an official WaveSpeed release unless it is linked from this page or from `wavespeed.ai`.
+The GitHub organization, repository URL, website domain, application name, icons, and the macOS and Android signing identities are part of the official distribution identity. A similarly named repository or application is not an official WaveSpeed release unless it is linked from this page or from `wavespeed.ai`.
 
 ## Support, Security, and Links
 

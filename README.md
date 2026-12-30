@@ -32,7 +32,11 @@ WaveSpeed Mobile brings the AI Playground, Featured Models, Creative Studio, mod
 - Full AI Playground with multi-tab support and camera capture
 - Featured Models with smart variant switching
 - Model browser with search, filter, and sorting
-- Creative Studio tools including face enhancement, background removal, image erasing, segmentation, and media conversion
+- Creative Studio tools including face swap, photo colorizing, face enhancement, background removal, image erasing, segmentation, and media conversion (face swap and photo colorizing need at least 4 GB of memory)
+- Instagram video downloader
+- Free Chat, with answers shown as they are written
+- A notification when your result is ready
+- Share photos, videos, and audio from other apps straight to WaveSpeed
 - History, My Assets, templates, and automatic saving
 - 18 languages, dark and light themes, Android 5.1+ (API 22)
 
